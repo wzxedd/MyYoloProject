@@ -1,0 +1,13 @@
+OPEN pipe1_ch0_640x480 ret=0 widths=[640, 1920] heights=[480, 1088]
+pipe1_ch0_640x480 ch=0 640x480: bytes=4147200 expected=460800
+pipe1_ch0_640x480 ch=1 1920x1088: bytes=3110400 expected=3133440
+pipe1_ch0_640x480 ch=2 640x480: bytes=460800 expected=460800
+pipe1_ch0_640x480 ch=2 1920x1088: bytes=3133440 expected=3133440
+OPEN pipe1_ch2_640x480only ret=0 widths=[640] heights=[480]
+pipe1_ch2_640x480only ch=0 640x480: bytes=4147200 expected=460800
+pipe1_ch2_640x480only ch=2 640x480: bytes=460800 expected=460800
+OPEN pipe1_official ret=0 widths=[512, 1920] heights=[512, 1088]
+pipe1_official ch=2 512x512: bytes=393216 expected=393216
+pipe1_official ch=2 1920x1088: bytes=3133440 expected=3133440
+pipe1_official ch=0 512x512: bytes=4147200 expected=393216
+pipe1_official ch=1 1920x1088: bytes=3110400 expected=3133440

@@ -1,0 +1,8 @@
+path: C:/Users/未知丑/Desktop/seal/dataset
+train: images/train
+val: images/val
+
+names:
+  0: black_seal
+  1: defect
+  2: seal

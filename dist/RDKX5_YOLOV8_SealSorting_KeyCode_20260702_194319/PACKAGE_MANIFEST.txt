@@ -1,0 +1,23 @@
+﻿RDK X5 YOLOv8 密封圈分拣重点代码包
+生成时间: 2026-07-02 19:43:19
+
+包含内容:
+1. 板端 MIPI + ONNX/BPU 实时分拣服务脚本: scripts/rdk/
+2. 摄像头、硬件接口、主控、训练/导出辅助代码
+3. RDK X5 部署配置: dist/rdkx5_deploy/config/、rdk_deploy/
+4. 类别文件: black_seal / defect / seal
+5. 关键模型文件: best.onnx、best.pt、RDK X5 .bin
+
+未包含内容:
+- DockerDesktopInstaller.exe
+- .conda 环境
+- 完整数据集图片、标注缓存和大体积校准图片
+- captures.zip、docx 渲染中间产物等非重点代码文件
+
+板端常用启动:
+BACKEND=onnx /home/sunrise/Desktop/rdk_realtime_monitor.sh
+BACKEND=bpu  /home/sunrise/Desktop/rdk_realtime_monitor.sh
+
+实时监测地址:
+http://192.168.128.10:8090/
+http://192.168.128.10:8090/stream.mjpg

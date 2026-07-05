@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Realtime Sorting Monitor
+Comment=Monitor RDK X5 seal sorting service status and targets
+Exec=xterm -T "Realtime Sorting Monitor" -geometry 120x36 -e "python3 /home/sunrise/Desktop/rdk_realtime_monitor.py; echo; echo Press Enter to close; read"
+Terminal=false
+Categories=Utility;

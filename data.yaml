@@ -1,0 +1,8 @@
+path: C:/Users/未知丑/Desktop/seal
+train: images
+val: images
+
+names:
+  0: black_seal
+  1: defect
+  2: seal

@@ -1,0 +1,4 @@
+﻿cd /userdata/rdkstudio/projects/studio-default-project/MyYoloProject
+chmod +x scripts/rdk/rdk_grasp_service.sh scripts/rdk/run_grasp_bpu_8090.sh
+scripts/rdk/run_grasp_bpu_8090.sh
+scripts/rdk/rdk_grasp_service.sh status

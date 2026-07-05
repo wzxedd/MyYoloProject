@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=RDK Realtime Sorting Monitor
+Comment=Start MIPI realtime seal sorting monitor and HTTP video stream
+Exec=/home/sunrise/Desktop/rdk_realtime_monitor.sh
+Terminal=true
+Categories=Development;

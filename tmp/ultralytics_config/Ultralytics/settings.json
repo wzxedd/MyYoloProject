@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "C:\\Users\\\u672a\u77e5\u4e11\\Desktop\\MyYoloProject\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "c5012c40a5b05853ce02e88c432e4c7627774b08d64626a3cda2fc895ab2f216",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": false
+}

@@ -1,0 +1,9 @@
+path: C:/Users/未知丑/Desktop/MyYoloProject/dataset
+train: images/train
+val: images/val
+
+nc: 3
+names:
+  0: semi-finished product
+  1: brown
+  2: black
